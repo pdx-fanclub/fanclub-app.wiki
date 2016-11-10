@@ -1,6 +1,3 @@
-First Major Group Project
- Submit Assignment
-Due Nov 21 by 10am  Points 50  Submitting a text entry box or a website url
 This project is to build a moderately complex data-driven web site using express.js, node and mongoDB. Your site should require user registration and login and allow users to perform CRUD operations against the data. The server should expose REST data endpoints for all needed data operations, as well as serve the front-end assets (js, html, css).
 
 FUNCTIONAL REQUIREMENTS:
