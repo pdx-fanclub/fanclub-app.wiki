@@ -62,5 +62,3 @@ As a bonus, you can:
 
 - be ultra creative, come up with cool stuff!!!
 
-Previous
-
