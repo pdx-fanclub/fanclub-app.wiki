@@ -1,18 +1,20 @@
-1. Upon signup:
+1. Upon signup: need 'user-read-email' for Scope
 
-https://api.spotify.com/v1/me?OATHTOKEN
+https://api.spotify.com/v1/me?OATHTOKEN  
+
+  For User.spotifyUserData:      
 
 	"display_name": "Greg Katchmar"
-	"id": "1164499821"      [USERID]  (can be used in place of 'me' below)
+	"id": "1164499821" (can be used in place of 'me' below)
 	"href": "https://api.spotify.com/v1/users/1164499821"
-	NO EMAIL; REMOVE FROM SCHEMA?
+	"email": "gunk55@msn.com"
 
 2. Then https://api.spotify.com/v1/me/playlists?OATHTOKEN
 
 	"total": 2   [number of "Items" below to iterate through, are output in reverse order of creation]
 	
 		items."name": "Test Playlist"
-		items."public": true    [CHECK THIS FOR EXCLUSION?]
+		items."public": true    [CHECK THIS FOR EXCLUSION OR DON'T INCLUDE IN SCOPE?]
 		items.tracks."href": "https://api.spotify.com/v1/users/1164499821/playlists/5PrOrdupSgp9KN2FtaljtU/tracks" [each one of these is called below]
 
 3.  https://api.spotify.com/v1/users/1164499821/playlists/5PrOrdupSgp9KN2FtaljtU/tracks?OATHTOKEN
