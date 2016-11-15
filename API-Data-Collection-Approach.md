@@ -2,7 +2,7 @@
 
 https://api.spotify.com/v1/me?OATHTOKEN  
 
-  For User.spotifyUserData:      
+For User.spotifyUserData:      
 
 	"display_name": "Greg Katchmar"
 	"id": "1164499821" (can be used in place of 'me' below)
