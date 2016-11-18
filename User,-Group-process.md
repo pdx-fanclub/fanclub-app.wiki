@@ -1,4 +1,4 @@
-Sign Up as User
+1.Sign Up as User
 POST:   localhost:3000/api/auth/signup
 
 
@@ -11,7 +11,7 @@ POST:   localhost:3000/api/auth/signup
 	POPULATES: "_id" : ObjectId("582cc6bbc9e2e50da0e73a46")
 
 
-Add Spotify info to User
+2.Add Spotify info to User
 PUT:  localhost:3000/api/spotify-user/582cc6bbc9e2e50da0e73a46
 
 
@@ -24,7 +24,7 @@ PUT:  localhost:3000/api/spotify-user/582cc6bbc9e2e50da0e73a46
        			 "email" : "gunk55@msn.com",
        			 "display_name" : "Greg Katchmar"
     		}
-Add new Group
+3.Add new Group
 POST:	 localhost:3000/api/groups
 
 
@@ -37,12 +37,12 @@ POST:	 localhost:3000/api/groups
 	POPULATES: "_id" : ObjectId("582ccd038735a523981685c3")
 
 
-Join Group and User with each other
+4.Join Group and User with each other
 PUT:  localhost:3000/api/groups/582ccd038735a523981685c3/users/582cc6bbc9e2e50da0e73a46
 
 
 =================
-Look at Users (curated view)
+1.Look at Users (curated view)
 GET:  localhost:3000/api/users
 
 
@@ -62,7 +62,7 @@ GET:  localhost:3000/api/users
 
 
 
-Look at Groups (curated view)
+2.Look at Groups (curated view)
 GET:	localhost:3000/api/groups
 
 
