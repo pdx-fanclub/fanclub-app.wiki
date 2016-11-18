@@ -1,4 +1,4 @@
-1. Upon signup: need 'user-read-email' for Scope
+Upon signup: need 'user-read-email' for Scope
 
 https://api.spotify.com/v1/me?OATHTOKEN  
 
@@ -9,7 +9,7 @@ For User.spotifyUserData:
 	"href": "https://api.spotify.com/v1/users/1164499821"
 	"email": "gunk55@msn.com"
 
-2. Then https://api.spotify.com/v1/me/playlists?OATHTOKEN
+Then https://api.spotify.com/v1/me/playlists?OATHTOKEN
 
 	"total": 2   [number of "Items" below to iterate through, are output in reverse order of creation]
 	
@@ -17,7 +17,7 @@ For User.spotifyUserData:
 		items.public: true    [CHECK THIS FOR EXCLUSION OR DON'T INCLUDE IN SCOPE?]
 		items.tracks.href: "https://api.spotify.com/v1/users/1164499821/playlists/5PrOrdupSgp9KN2FtaljtU/tracks" [each one of these is called below]
 
-3.  https://api.spotify.com/v1/users/1164499821/playlists/5PrOrdupSgp9KN2FtaljtU/tracks?OATHTOKEN
+https://api.spotify.com/v1/users/1164499821/playlists/5PrOrdupSgp9KN2FtaljtU/tracks?OATHTOKEN
 
 	"total": 5  [number of "Items" below to iterate through, are output in order of creation]
 
